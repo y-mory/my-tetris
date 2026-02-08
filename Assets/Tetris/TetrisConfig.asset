@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3184bf7fd5274a61a263ce7b707c114, type: 3}
+  m_Name: TetrisConfig
+  m_EditorClassIdentifier: Assembly-CSharp::TetrisConfig
+  baseDropInterval: 0.8
+  dropStep: 0.06
+  minDropInterval: 0.08
+  lockDelay: 0.5
+  moveRepeatDelay: 0.15
+  moveRepeatRate: 0.05
+  softDropRepeatRate: 0.02
+  singleLine: 100
+  doubleLine: 300
+  tripleLine: 500
+  tetrisLine: 800
+  blockPrefab: {fileID: 7147662933277067394, guid: b5d57d9569031424faf66130e881c6c6, type: 3}
